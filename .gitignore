@@ -44,3 +44,4 @@ build/
 *.iml
 target/*
 !target/allure-results/
+!target/site/

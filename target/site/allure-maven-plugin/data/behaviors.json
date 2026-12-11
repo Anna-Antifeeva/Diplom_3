@@ -1,0 +1,122 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Switching to the 'Соусы' tab",
+    "uid" : "7468b799fe98e350",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965079231,
+      "stop" : 1796965089088,
+      "duration" : 9857
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Switching to the 'Начинки' tab",
+    "uid" : "cb7bdf75fefe5e97",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965089234,
+      "stop" : 1796965091520,
+      "duration" : 2286
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Switching to the 'Булки' tab",
+    "uid" : "8b880fc67a8cf159",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965091536,
+      "stop" : 1796965093901,
+      "duration" : 2365
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Login via click the 'Личный Кабинет' button on the main page",
+    "uid" : "f8bcb8856b46efcd",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965093903,
+      "stop" : 1796965102578,
+      "duration" : 8675
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Login via click 'Войти в аккаунт' button on the main page",
+    "uid" : "e94bba024ba1ed3f",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965102585,
+      "stop" : 1796965106203,
+      "duration" : 3618
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Log in user the 'Восстановить пароль' link in the button 'Личный кабинет'",
+    "uid" : "37c2932cd8217f0c",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965106205,
+      "stop" : 1796965109772,
+      "duration" : 3567
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Log in user the 'Войти' link in the registration form",
+    "uid" : "efc4649921d6301d",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965109774,
+      "stop" : 1796965113334,
+      "duration" : 3560
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Successful registration",
+    "uid" : "508898f85d13635d",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965113336,
+      "stop" : 1796965116916,
+      "duration" : 3580
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "Registration with a short invalid password",
+    "uid" : "a4ce48a179e3cb36",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1796965116916,
+      "stop" : 1796965119649,
+      "duration" : 2733
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  } ]
+}

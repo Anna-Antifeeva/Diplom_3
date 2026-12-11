@@ -1,0 +1,194 @@
+{
+  "uid" : "a4ce48a179e3cb36",
+  "name" : "Registration with a short invalid password",
+  "fullName" : "tests.RegistrationTest.testRegistrationWithShortInvalidPassword",
+  "historyId" : "439756b7413055808fde2331fbda94e7",
+  "time" : {
+    "start" : 1796965116916,
+    "stop" : 1796965119649,
+    "duration" : 2733
+  },
+  "description" : "If the password length is less than 6 characters, an error message appears",
+  "descriptionHtml" : "<p>If the password length is less than 6 characters, an error message appears</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "If the password length is less than 6 characters, an error message appears",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Открытие главной страницы",
+      "time" : {
+        "start" : 1796965117670,
+        "stop" : 1796965118797,
+        "duration" : 1127
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по кнопке 'Войти в аккаунт'",
+      "time" : {
+        "start" : 1796965118797,
+        "stop" : 1796965118873,
+        "duration" : 76
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по ссылке 'Зарегистрироваться'",
+      "time" : {
+        "start" : 1796965118874,
+        "stop" : 1796965118940,
+        "duration" : 66
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Заполнение полей для регистрации",
+      "time" : {
+        "start" : 1796965118941,
+        "stop" : 1796965119152,
+        "duration" : 211
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "name",
+        "value" : "Jeremy"
+      }, {
+        "name" : "email",
+        "value" : "abernathy1796965095050@yandex.ru"
+      }, {
+        "name" : "password",
+        "value" : "61769"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Клик по кнопке 'Зарегистрироваться'",
+      "time" : {
+        "start" : 1796965119152,
+        "stop" : 1796965119204,
+        "duration" : 52
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Проверка отображения ошибки 'Некорректный пароль'",
+      "time" : {
+        "start" : 1796965119204,
+        "stop" : 1796965119239,
+        "duration" : 35
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796965119482,
+        "stop" : 1796965119649,
+        "duration" : 167
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : ""
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 7,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "tests"
+  }, {
+    "name" : "testClass",
+    "value" : "tests.RegistrationTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testRegistrationWithShortInvalidPassword"
+  }, {
+    "name" : "suite",
+    "value" : "tests.RegistrationTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "6984@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "94f0fda7becbb9b7",
+      "status" : "passed",
+      "time" : {
+        "start" : 1796965060472,
+        "stop" : 1796965062916,
+        "duration" : 2444
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "a4ce48a179e3cb36.json",
+  "parameterValues" : [ ]
+}
