@@ -1,0 +1,224 @@
+{
+  "uid" : "efc4649921d6301d",
+  "name" : "Log in user the 'Войти' link in the registration form",
+  "fullName" : "tests.LoginTest.testLoginLinkRegistrationForm",
+  "historyId" : "c9e7e41b168fed154490eedde9df8b0c",
+  "time" : {
+    "start" : 1796965109774,
+    "stop" : 1796965113334,
+    "duration" : 3560
+  },
+  "description" : "User can log in to profile using the link in the registration form",
+  "descriptionHtml" : "<p>User can log in to profile using the link in the registration form</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "User can log in to profile using the link in the registration form",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание пользователя",
+      "time" : {
+        "start" : 1796965110534,
+        "stop" : 1796965110792,
+        "duration" : 258
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "model.UserModel@3d63becf"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Открытие главной страницы",
+      "time" : {
+        "start" : 1796965110824,
+        "stop" : 1796965111929,
+        "duration" : 1105
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по кнопке 'Войти в аккаунт'",
+      "time" : {
+        "start" : 1796965111944,
+        "stop" : 1796965112028,
+        "duration" : 84
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по ссылке 'Зарегистрироваться'",
+      "time" : {
+        "start" : 1796965112029,
+        "stop" : 1796965112116,
+        "duration" : 87
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по ссылке 'Войти'",
+      "time" : {
+        "start" : 1796965112118,
+        "stop" : 1796965112188,
+        "duration" : 70
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Ввод email и пароль для входа в аккаунт",
+      "time" : {
+        "start" : 1796965112189,
+        "stop" : 1796965112362,
+        "duration" : 173
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "email",
+        "value" : "abernathy1796965095050@yandex.ru"
+      }, {
+        "name" : "password",
+        "value" : "978123"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Клик по кнопке 'Войти'",
+      "time" : {
+        "start" : 1796965112362,
+        "stop" : 1796965112412,
+        "duration" : 50
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Проверка отображения кнопки 'Оформить заказ'",
+      "time" : {
+        "start" : 1796965112412,
+        "stop" : 1796965112948,
+        "duration" : 536
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796965113160,
+        "stop" : 1796965113334,
+        "duration" : 174
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MmY3NWU5MWNhMDAxYjIzZmZiYyIsImlhdCI6MTc5Njk2NTExMSwiZXhwIjoxNzk2OTY2MzExfQ.BeGgA0QbSHaAGZSPPhOj1pEa3a_Sd7vWOqrup9bhpeY"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 9,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "tests"
+  }, {
+    "name" : "testClass",
+    "value" : "tests.LoginTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testLoginLinkRegistrationForm"
+  }, {
+    "name" : "suite",
+    "value" : "tests.LoginTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "6984@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "1996f908dfda5d7e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1796965054303,
+        "stop" : 1796965057346,
+        "duration" : 3043
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "efc4649921d6301d.json",
+  "parameterValues" : [ ]
+}

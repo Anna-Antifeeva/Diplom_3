@@ -1,0 +1,202 @@
+{
+  "uid" : "720b0002011d0ce6",
+  "name" : "Successful registration",
+  "fullName" : "tests.RegistrationTest.testSuccessfulRegistration",
+  "historyId" : "92a4de25b160021a12d2a236c50642b3",
+  "time" : {
+    "start" : 1796965057357,
+    "stop" : 1796965060471,
+    "duration" : 3114
+  },
+  "description" : "If the name, email, and password fields are filled with valid values, the user can register",
+  "descriptionHtml" : "<p>If the name, email, and password fields are filled with valid values, the user can register</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "If the name, email, and password fields are filled with valid values, the user can register",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Открытие главной страницы",
+      "time" : {
+        "start" : 1796965057952,
+        "stop" : 1796965058979,
+        "duration" : 1027
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по кнопке 'Войти в аккаунт'",
+      "time" : {
+        "start" : 1796965058979,
+        "stop" : 1796965059047,
+        "duration" : 68
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по ссылке 'Зарегистрироваться'",
+      "time" : {
+        "start" : 1796965059047,
+        "stop" : 1796965059108,
+        "duration" : 61
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Заполнение полей для регистрации",
+      "time" : {
+        "start" : 1796965059110,
+        "stop" : 1796965059281,
+        "duration" : 171
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "name",
+        "value" : "Karine"
+      }, {
+        "name" : "email",
+        "value" : "morissette1796965043443@yandex.ru"
+      }, {
+        "name" : "password",
+        "value" : "359686"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Клик по кнопке 'Зарегистрироваться'",
+      "time" : {
+        "start" : 1796965059281,
+        "stop" : 1796965059330,
+        "duration" : 49
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Проверка отображения кнопки 'Войти'",
+      "time" : {
+        "start" : 1796965059330,
+        "stop" : 1796965059875,
+        "duration" : 545
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Вход пользователя",
+      "time" : {
+        "start" : 1796965059875,
+        "stop" : 1796965060111,
+        "duration" : 236
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "model.UserModel@720d5d1b"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796965060291,
+        "stop" : 1796965060471,
+        "duration" : 180
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MmM0NWU5MWNhMDAxYjIzZmZiMCIsImlhdCI6MTc5Njk2NTA2MCwiZXhwIjoxNzk2OTY2MjYwfQ.KWjXnFQWUd2mzTmVzXJyQn_mfd3hyDS6qcCAhG1DlbQ"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 8,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "tests"
+  }, {
+    "name" : "testClass",
+    "value" : "tests.RegistrationTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testSuccessfulRegistration"
+  }, {
+    "name" : "suite",
+    "value" : "tests.RegistrationTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "8792@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "720b0002011d0ce6.json",
+  "parameterValues" : [ ]
+}

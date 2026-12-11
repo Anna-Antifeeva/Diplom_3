@@ -1,0 +1,130 @@
+{
+  "uid" : "e97e4ff8c1747d1c",
+  "name" : "Switching to the 'Начинки' tab",
+  "fullName" : "tests.ConstructorTest.testSwitchingFillingsTab",
+  "historyId" : "2f87ba3cc29e93cb467906dcff05eff7",
+  "time" : {
+    "start" : 1796965038373,
+    "stop" : 1796965040473,
+    "duration" : 2100
+  },
+  "description" : "Clicking on the 'Начинки' tab makes it active in the builder",
+  "descriptionHtml" : "<p>Clicking on the 'Начинки' tab makes it active in the builder</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "Clicking on the 'Начинки' tab makes it active in the builder",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Открытие главной страницы",
+      "time" : {
+        "start" : 1796965038920,
+        "stop" : 1796965039842,
+        "duration" : 922
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по вкладке 'Начинки'",
+      "time" : {
+        "start" : 1796965039842,
+        "stop" : 1796965040081,
+        "duration" : 239
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Получение названия активной вкладки",
+      "time" : {
+        "start" : 1796965040081,
+        "stop" : 1796965040107,
+        "duration" : 26
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796965040306,
+        "stop" : 1796965040473,
+        "duration" : 167
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : ""
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 4,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "tests"
+  }, {
+    "name" : "testClass",
+    "value" : "tests.ConstructorTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testSwitchingFillingsTab"
+  }, {
+    "name" : "suite",
+    "value" : "tests.ConstructorTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "8792@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "e97e4ff8c1747d1c.json",
+  "parameterValues" : [ ]
+}

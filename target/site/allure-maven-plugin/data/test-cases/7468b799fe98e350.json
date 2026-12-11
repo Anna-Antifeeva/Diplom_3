@@ -1,0 +1,140 @@
+{
+  "uid" : "7468b799fe98e350",
+  "name" : "Switching to the 'Соусы' tab",
+  "fullName" : "tests.ConstructorTest.testSwitchingSaucesTab",
+  "historyId" : "e0135d42f3b34acf261e924a9a85a102",
+  "time" : {
+    "start" : 1796965079231,
+    "stop" : 1796965089088,
+    "duration" : 9857
+  },
+  "description" : "Clicking on the 'Соусы' tab makes it active in the builder",
+  "descriptionHtml" : "<p>Clicking on the 'Соусы' tab makes it active in the builder</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "Clicking on the 'Соусы' tab makes it active in the builder",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Открытие главной страницы",
+      "time" : {
+        "start" : 1796965084745,
+        "stop" : 1796965085833,
+        "duration" : 1088
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Клик по вкладке 'Соусы'",
+      "time" : {
+        "start" : 1796965085834,
+        "stop" : 1796965085890,
+        "duration" : 56
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Получение названия активной вкладки",
+      "time" : {
+        "start" : 1796965085891,
+        "stop" : 1796965085912,
+        "duration" : 21
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : false
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796965086238,
+        "stop" : 1796965089082,
+        "duration" : 2844
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : ""
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 4,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "tests"
+  }, {
+    "name" : "testClass",
+    "value" : "tests.ConstructorTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testSwitchingSaucesTab"
+  }, {
+    "name" : "suite",
+    "value" : "tests.ConstructorTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "6984@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "bf04e49ccd3638ec",
+      "status" : "passed",
+      "time" : {
+        "start" : 1796965030797,
+        "stop" : 1796965038249,
+        "duration" : 7452
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "7468b799fe98e350.json",
+  "parameterValues" : [ ]
+}
